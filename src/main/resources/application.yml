@@ -1,0 +1,7 @@
+server:
+  port: 8080
+
+quiz:
+  # Optional. If set, loads questions.json from disk.
+  # dataPath: /absolute/path/to/questions.json
+  dataPath:
